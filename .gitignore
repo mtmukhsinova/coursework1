@@ -1,0 +1,16 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Node (если будете добавлять инструменты)
+node_modules/
+npm-debug.log*
+
+# Локальные бэкапы данных приложения
+*medtracker_backup*.json
+*medtracker_report*.html

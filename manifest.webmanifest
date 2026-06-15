@@ -1,0 +1,23 @@
+{
+  "name": "МедТрекер — напоминание о лекарствах",
+  "short_name": "МедТрекер",
+  "description": "Напоминания о приёме лекарств, дневник жизненных показателей и совмещённые графики для врача.",
+  "lang": "ru",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f1b2d",
+  "theme_color": "#0f1b2d",
+  "categories": ["health", "medical", "lifestyle"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Добавить показатель", "short_name": "Показатель", "url": "./index.html#vitals" },
+    { "name": "Отчёт врачу", "short_name": "Отчёт", "url": "./index.html#report" }
+  ]
+}
